@@ -1,0 +1,10 @@
+# Python 3.10+ (tested on 3.13)
+# CPU PyTorch:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.45
+opencv-python>=4.9
+pillow>=10.0
+numpy>=1.26
+
+# Optional: ONNX backend (scripts/gen_depth_onnx.py)
+# onnxruntime>=1.17

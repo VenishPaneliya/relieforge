@@ -1,0 +1,42 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---------- Large generated 3D outputs (100-300 MB each, over GitHub's limit) ----------
+# Publish finished STLs via GitHub Releases instead.
+*.stl
+*.obj
+*.mtl
+*.glb
+*.gltf
+*.fbx
+*.ply
+
+# ---------- Blender ----------
+*.blend
+*.blend[0-9]*
+examples/*/output/
+
+# ---------- Model weights (download separately, see models/README.md) ----------
+models/*
+!models/README.md
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# ---------- Local-only ----------
+archive/
+*.db
+_*.png
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
