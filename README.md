@@ -1,4 +1,4 @@
-# Neural Depth Analysis: 2D to 3D Relief Pipeline
+# Relieforge: 2D Image to 3D Relief
 
 Turn a single 2D image into a **3D bas-relief** you can manufacture: a carved front, a flat back,
 and a watertight STL at an exact size in millimetres, ready for CNC or 3D printing.
